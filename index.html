@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prop Journal</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b1120;color:#f1f5f9;
+ font-family:Arial,sans-serif;padding:20px;
+}
+header{display:flex;justify-content:space-between;align-items:center}
+h2{font-size:22px;margin:0}
+.small{color:#94a3b8;font-size:13px}
+.card{
+ background:#151f32;border:1px solid #26344b;
+ border-radius:16px;padding:18px;margin-top:18px;
+}
+.balance{font-size:32px;font-weight:bold;margin:12px 0}
+.green{color:#22c55e}
+.progress{
+ background:#29364b;height:9px;border-radius:20px;
+ overflow:hidden;margin-top:12px
+}
+.bar{width:0%;height:100%;background:#22c55e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{font-size:22px;font-weight:bold;margin-top:8px}
+button{
+ width:100%;padding:15px;border:0;border-radius:12px;
+ background:#2563eb;color:white;font-size:15px;
+ font-weight:bold;margin-top:12px;cursor:pointer
+}
+button.secondary{background:#26344b}
+h3{margin:0 0 8px}
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <h2>PROP JOURNAL</h2>
+  <div class="small">ZIBROCK · $25,000 ACCOUNT</div>
+ </div>
+ <div class="small">ICT / SMC</div>
+</header>
+
+<div class="card">
+ <div class="small">CURRENT BALANCE</div>
+ <div class="balance" id="balance">$25,000.00</div>
+ <div class="small">Profit Target: $1,000</div>
+ <div class="progress"><div class="bar" id="progress"></div></div>
+ <div class="small" id="progressText">0% completed</div>
+</div>
+
+<div class="grid">
+ <div class="card">
+  <div class="small">TOTAL PROFIT</div>
+  <div class="stat green" id="profit">$0.00</div>
+ </div>
+ <div class="card">
+  <div class="small">WIN RATE</div>
+  <div class="stat" id="winrate">0%</div>
+ </div>
+ <div class="card">
+  <div class="small">TOTAL TRADES</div>
+  <div class="stat" id="trades">0</div>
+ </div>
+ <div class="card">
+  <div class="small">MAX DAILY LOSS</div>
+  <div class="stat">$150</div>
+ </div>
+</div>
+
+<div class="card">
+ <h3>Trading Control</h3>
+ <button onclick="newTrade()">+ NEW TRADE</button>
+ <button class="secondary" onclick="showHistory()">TRADE HISTORY</button>
+ <button class="secondary" onclick="showReport()">REPORTS</button>
+</div>
+
+<div class="card">
+ <div class="small">MY JOURNEY</div>
+ <h3>From $25,000 to First Payout</h3>
+ <div class="small">Real trades. Real results. No fake numbers.</div>
+</div>
+
+<script>
+const tg = window.Telegram?.WebApp;
+if(tg){
+ tg.ready();
+ tg.expand();
+}
+
+function newTrade(){
+ alert("New Trade form will be added in the next version.");
+}
+function showHistory(){
+ alert("Trade History will be added in the next version.");
+}
+function showReport(){
+ alert("Reports will be added in the next version.");
+}
+</script>
+
+</body>
+</html>
